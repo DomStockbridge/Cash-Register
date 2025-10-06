@@ -1,0 +1,86 @@
+* root {
+box-sizing: border-box;
+}
+body {
+  background-color: #2E2E2E;
+  color: #D4AF37;
+  font-size: 1.4rem;
+  font-family: "inter", sans-serif;
+}
+main {
+  width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+h1 {
+  width: 300px;
+  margin-inline: auto;
+  margin-bottom: 0;
+  border-bottom: 2px solid #156b46;
+}
+p {
+  margin: 10px;
+}
+input {
+  width: 140px;
+  height: 40px;
+  margin-inline: 15px;
+  align-content: center; 
+  margin-block: 10px;
+  background-color: #f2e7d8;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 0 2px 0 #f2e7d8;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+button {
+  width: 130px;
+  height: 50px;
+  margin-block: auto;
+  background-color: #f2e7d8;
+  align-content: center; 
+  border: 2px solid #156b46;
+  border-radius: 50px;
+  color: #156b46;
+  font-weight: 600;
+}
+button:hover {
+  cursor: pointer;
+  color: #f0e3d4;
+  background-color: #156b46 ;
+
+}
+input:focus {
+  outline: 3px solid #239b67;
+}
+.cash-machine {
+  border: solid 3px #156b46;
+  border-radius: 5px;
+  width: 300px;
+  padding: 20px;
+  margin: auto;
+  align-content:center;
+}
+.item-div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+}
+.cash-title {
+  border-bottom: 2px solid #156b46;
+  width: 180px;
+  margin-inline: auto;
+}
+.inputAndLabel{
+  margin-bottom: 20px;
+}
+#change-due {
+  color: #156b46;
+  margin-top: none;
+  margin-bottom: 10px;
+}
